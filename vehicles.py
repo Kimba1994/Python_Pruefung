@@ -1,13 +1,9 @@
 class Vehicle:
     battery_status = 100
+    statiion_ID = 0
+    vehicle_status = ("maintenance")
     # new empty dataframe ?
 
-    def __init__(self, ID, type, station, status):
+    def __init__(self, ID, type):
         self.vehicle_ID = ID
         self.vehicle_type = type
-        # in constructor or fixed value for new vehicle (status=maintanence/station=none)
-        self.statiion_ID = station
-        self.vehicle_status = status
-
-
-
