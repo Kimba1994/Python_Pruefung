@@ -1,0 +1,24 @@
+station_id,station_name,coordinates,max_capacity,amount_current,amount_problematical,amount_available
+101,Hauptbahnhof,"(53.0831, 8.8136)",20,23,3,20
+102,Universität / Zentralbereich,"(53.1079, 8.8525)",18,16,4,12
+103,Domsheide,"(53.0746, 8.8099)",17,15,2,13
+104,Am Brill,"(53.0779, 8.8013)",15,12,3,9
+105,Sielwall / Ostertorsteinweg,"(53.0735, 8.8287)",16,18,3,15
+106,"Waterfront, AG-Weser-Straße","(53.1111, 8.7481)",15,11,2,9
+107,"Hochschule Bremen ZIMT, Flughafenallee 10","(53.0555, 8.7880)",8,6,1,5
+108,Bahnhof Neustadt,"(53.0759, 8.7858)",7,5,1,4
+109,"Flughafen Bremen, Flughafendamm","(53.0497, 8.7899)",10,8,0,8
+110,Leibnizplatz,"(53.0702, 8.8030)",7,5,0,5
+111,Kattenturm-Mitte,"(53.0420, 8.8270)",5,1,0,1
+112,Roland-Center Huchting,"(53.0479, 8.7433)",9,6,0,6
+113,Weserstadion,"(53.0664, 8.8376)",10,7,2,5
+114,"Focke-Museum, Schwachhauser Heerstraße","(53.0924, 8.8640)",6,4,0,4
+115,"Rhododendronpark, Deliusweg","(53.0928, 8.8846)",6,4,1,3
+116,Findorffmarkt,"(53.0905, 8.7960)",7,5,0,5
+117,"Speicher XI, Überseestadt","(53.0950, 8.7790)",8,6,1,5
+118,Bahnhof Burg,"(53.1597, 8.7047)",5,3,0,3
+119,Bahnhof Vegesack,"(53.1695, 8.6291)",9,6,2,4
+120,Bahnhof Hemelingen,"(53.0540, 8.8871)",6,3,0,3
+121,Bahnhof Mahndorf,"(53.0398, 8.9446)",5,1,0,1
+122,Parkallee / Bürgerpark,"(53.0852, 8.8267)",6,3,0,3
+123,Bahnhof St. Magnus,"(53.1715, 8.6698)",5,2,0,2
